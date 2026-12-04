@@ -1,0 +1,21 @@
+
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+  background: #f0f3f8;
+  box-sizing: border-box;
+}
+
+.app h1 {
+  color: #012601;
+  font-family: Arial, sans-serif;
+}
